@@ -1,0 +1,90 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "Hey",
+                "Yo",
+                "How are you",
+                "Is anyone there?",
+                "Hello",
+                "Good day"
+            ],
+            "responses": [
+                "Hey :D",
+                "Hello, thanks for visiting!",
+                "Hi there, what can I do for you?",
+                "Hi there, how can I help you?"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "See you later",
+                "Goodbye"
+            ],
+            "responses": [
+                "See you later, thanks for visiting!",
+                "Bye!",
+                "Have a nice day!"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "Thanks",
+                "Thank you",
+                "That's helpfull",
+                "Thank's a lot!"
+            ],
+            "responses": [
+                "Happy to help!",
+                "No problem!",
+                "Any time!"
+            ]
+        },
+        {
+            "tag": "items",
+            "patterns": [
+                "Which items do you have?",
+                "What items do you have?",
+                "What do you sell",
+                "What kinds of items are there?"
+            ],
+            "responses": [
+                "We sell coffee and tea",
+                "We have coffee and tea"
+            ]
+        },
+        {
+            "tag": "payment",
+            "patterns": [
+                "Do you take credit cards?",
+                "Do you accept Mastercard?",
+                "Can I pay with paypal?",
+                "Are you cash only?",
+                "With what can I pay?"
+            ],
+            "responses": [
+                "We accept VISA, MASTERCARD and Paypal",
+                "You can pay with VISA, MASTERCARD and Paypal"
+            ]
+        },
+        {
+            "tag": "funny",
+            "patterns": [
+                "Tell me something funny",
+                "Tell me a joke",
+                "Say a joke",
+                "Tell me another joke"
+            ],
+            "responses": [
+                "What do you call a pony with a cough? A little horse!",
+                "What did one hat say to the other? You wait here. Ill go on a head!",
+                "What do you call a magic dog? A labracadabrador!"
+            ]
+        }
+    ]
+}
