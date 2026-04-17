@@ -58,7 +58,7 @@ hidden_size = 8
 output_size = len(tags)
 input_size = len(X_train[0])
 learning_rate = 0.001
-num_epochs = 1000
+num_epochs = 900
 
 dataset = ChatDataset()
 train_loader = DataLoader(dataset=dataset, batch_size=batch_size, shuffle=True, num_workers=0)
@@ -72,23 +72,40 @@ criterion = nn.CrossEntropyLoss()
 optimizer = torch.optim.Adam(model.parameters(), lr=learning_rate)
 
 for epoch in range(num_epochs):
+    running_loss = 0
+    correct_total = 0
+    total_total = 0
+
     for (words, labels) in train_loader:
         words = words.to(device)
         labels = labels.to(device)
 
         # Forward
         output = model(words)
-        loss = criterion(output,labels)
-        
-        # Backward and optimizer step
+        loss = criterion(output, labels)
+
+        # Track loss
+        running_loss += loss.item()
+
+        # Accuracy
+        predicted = torch.argmax(output, dim=1)
+        correct_total += (predicted == labels).sum().item()
+        total_total += labels.size(0)
+
+        # Backward
         optimizer.zero_grad()
         loss.backward()
         optimizer.step()
 
-    if (epoch +1) % 100 == 0:
-        print(f"epoch {epoch+1}/{num_epochs}, loss={loss.item():.4f}")
+    if (epoch + 1) % 100 == 0:
+        accuracy = 100 * correct_total / total_total
+        avg_loss = running_loss / len(train_loader)
 
-print(f"final loss, loss={loss.item():.4f}")
+        print(f"epoch {epoch+1}/{num_epochs}, "
+              f"loss={avg_loss:.4f}, accuracy={accuracy:.2f}%")
+
+print(f"Final data: epoch {epoch+1}/{num_epochs}, "
+              f"loss={avg_loss:.4f}, accuracy={accuracy:.2f}%")
 
 # Saving data
 data = {

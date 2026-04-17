@@ -8,14 +8,22 @@ class NeuralNet(nn.Module): # Creating the neural network (brain of ai)
         self.l2 = nn.Linear(hidden_size, hidden_size)
         self.l3 = nn.Linear(hidden_size, num_classes)
         self.relu = nn.ReLU()
+        self.dropout = nn.Dropout(p=0.15) # Dropout (disables 2.3% of neurons per forward)
         
     def forward(self, x):
         out = self.l1(x)
         out = self.relu(out)
+
+        out = self.dropout(out)
+        # print("Dropout applied:", (out == 0).sum().item())
+
         out = self.l2(out)
         out = self.relu(out)
+
+        out = self.dropout(out)
+        # print("Dropout again:", (out == 0).sum().item())
+
         out = self.l3(out)
-        # NO ACTIVATION ACTION AND SOFTMAX HERE!
         return out
 
 

@@ -3,87 +3,369 @@
         {
             "tag": "greeting",
             "patterns": [
-                "Hi",
-                "Hey",
-                "Yo",
-                "How are you",
-                "Is anyone there?",
-                "Hello",
-                "Good day"
+                "Hi", "Hii", "Hiii", "Hey", "Heey", "Heyy", "Heyyy", "Yo", "Yoo", "Yooo", "Is anyone there?", "Hello", "Helloo",
+                "Hi there", "Hey there", "Good day", "Howdy", "Greetings", "Sup",
+                "What's good?", "Anyone home?", "Hola", "Good morning", "Good afternoon",
+                "Good evening", "Morning!", "Evening!"
             ],
             "responses": [
                 "Hey :D",
                 "Hello, thanks for visiting!",
                 "Hi there, what can I do for you?",
-                "Hi there, how can I help you?"
+                "Hi there, how can I help you?",
+                "Hey! Great to see you!",
+                "Hello! Welcome, how can I assist?",
+                "Hi! What brings you here today?",
+                "Hey there! Need any help?",
+                "Greetings! How can I be of service?",
+                "Well hello there! What can I do for you?",
+                "Hey, glad you stopped by! How can I help?",
+                "Hi! Feel free to ask me anything!"
+            ]
+        },
+        {
+            "tag": "question",
+            "patterns": [
+                "How are you?", "How r u?", "How r you?", "How do you feel?", "How u feel?",
+                "What's your day?", "Are you okay?", "R u okay?", "How's it going?",
+                "How's it goin?", "What's up?", "Whats up?", "How's everything?",
+                "How everything?", "You doing well?", "You good?", "All good?",
+                "Hows life?", "How's life?", "You alright?", "U alright?"
+            ],
+            "responses": [
+                "I am good :) Thanks for asking!",
+                "I am great!",
+                "I feel good! Thanks for asking!",
+                "Doing fantastic, thank you!",
+                "Never been better! What can I help you with?",
+                "All good here! How about you?",
+                "I'm running perfectly! Thanks for checking in :)",
+                "Absolutely wonderful! What can I do for you today?",
+                "Feeling great and ready to help!",
+                "Top notch, thanks! What do you need?",
+                "Couldn't be better! What's on your mind?"
             ]
         },
         {
             "tag": "goodbye",
             "patterns": [
-                "Bye",
-                "See you later",
-                "Goodbye"
+                "Bye", "Byee", "See you later", "See u later", "Goodbye", "Goodbyee",
+                "C u", "Talk soon", "Later", "Laters", "Cya", "Take care", "Gotta go",
+                "I'm leaving", "Im leaving", "Have a good one", "Peace", "Adios",
+                "Farewell", "Catch you later", "Until next time", "Gbye", "G'bye"
             ],
             "responses": [
                 "See you later, thanks for visiting!",
                 "Bye!",
-                "Have a nice day!"
+                "Have a nice day!",
+                "Goodbye! Come back soon!",
+                "Take care! See you next time!",
+                "It was great chatting with you, bye!",
+                "Thanks for stopping by, have a great day!",
+                "Farewell! Don't hesitate to come back if you need anything!",
+                "Catch you later! Stay awesome :)",
+                "Bye bye! Hope to see you again soon!",
+                "Have a wonderful day ahead!",
+                "Until next time! Take care of yourself!"
             ]
         },
         {
             "tag": "thanks",
             "patterns": [
-                "Thanks",
-                "Thank you",
-                "That's helpfull",
-                "Thank's a lot!"
+                "Thanks", "Thankss", "Thx", "Thxx", "Thxxx", "Ty", "Tyy", "Tyyy", "Thank you", "Thankyou",
+                "That's helpful", "Thats helpful", "Thanks a lot!", "Thankkks",
+                "Much appreciated", "Thank u", "Appreciate it", "I appreciate it",
+                "Great help", "You're awesome", "Ur awesome", "You're helpful",
+                "Cheers", "Thanks so much", "Many thanks"
             ],
             "responses": [
                 "Happy to help!",
                 "No problem!",
-                "Any time!"
+                "Any time!",
+                "Glad I could help!",
+                "Of course! Let me know if you need anything else!",
+                "You're very welcome!",
+                "My pleasure!",
+                "Always happy to assist!",
+                "Don't mention it!",
+                "That's what I'm here for!",
+                "Sure thing! Feel free to ask anytime!",
+                "It was my pleasure, hope to help again soon!"
             ]
         },
         {
             "tag": "items",
             "patterns": [
-                "Which items do you have?",
-                "What items do you have?",
-                "What do you sell",
-                "What kinds of items are there?"
+                "Which items do you have?", "What items do you have?", "What items u have?",
+                "What do you sell?", "What do you sell", "Wat u sell?",
+                "What kinds of items are there?", "What u got?", "Whats available?",
+                "Show me items", "What's in the shop?", "Whats in the shop?",
+                "What can I order?", "What can i get?", "What's for sale?",
+                "Product list?", "Show me what you have", "Product catalogue?",
+                "What coffee do you have?", "Tell me about your products",
+                "Do you sell electronics?", "Any clothing?", "Do you sell accessories?",
+                "What gadgets do you have?", "Any home items?", "Do you sell bags?",
+                "What categories do you have?", "Any new products?", "Do you sell phones?"
             ],
             "responses": [
-                "We sell coffee and tea",
-                "We have coffee and tea"
+                "We sell coffee beans, coffee equipment, electronics, clothing, bags, accessories, and home goods — all available online!",
+                "Our store carries coffee (beans, pods, and brewing gear), electronics, fashion items, bags, accessories, and home essentials!",
+                "You can order premium coffee products, electronics, clothing, bags, accessories, and home goods from our online store!",
+                "We stock a wide range: coffee beans and equipment, electronics, clothing, bags, accessories, and home items!",
+                "Our catalogue includes coffee products, consumer electronics, fashion, bags, accessories, and home goods. Browse our website for the full list!",
+                "From premium coffee beans and brewing equipment to electronics, clothing, bags, and home goods — we've got it all!",
+                "We offer coffee products, electronics, clothing, bags, accessories, and home essentials. Want details on any category?",
+                "Our online shop features coffee, electronics, fashion, bags, accessories, and home goods. Visit our website to explore everything!"
             ]
         },
         {
             "tag": "payment",
             "patterns": [
-                "Do you take credit cards?",
-                "Do you accept Mastercard?",
-                "Can I pay with paypal?",
-                "Are you cash only?",
-                "With what can I pay?"
+                "Do you take credit cards?", "Do u take credit cards?",
+                "Do you accept Mastercard?", "Do u accept mastercard?",
+                "Can I pay with paypal?", "Can i pay with paypal?", "U accept paypal?",
+                "Are you cash only?", "Cash only?", "With what can I pay?",
+                "How can i pay?", "Payment methods?", "Do you take debit?",
+                "Can I pay by card?", "Do u take VISA?", "Is PayPal accepted?",
+                "What payment do u accept?", "Can i use a card?",
+                "Do you take online payment?", "Digital payment ok?", "Can I pay online?"
             ],
             "responses": [
-                "We accept VISA, MASTERCARD and Paypal",
-                "You can pay with VISA, MASTERCARD and Paypal"
+                "We only accept VISA, MASTERCARD and Paypal!",
+                "You can pay with VISA, MASTERCARD and Paypal!",
+                "We support VISA, MASTERCARD and Paypal as payment methods!",
+                "Our accepted payment methods are VISA, MASTERCARD and Paypal!",
+                "Feel free to pay using VISA, MASTERCARD or Paypal!",
+                "We keep it simple — VISA, MASTERCARD and Paypal are all welcome!",
+                "VISA, MASTERCARD and Paypal are our supported payment options!",
+                "We don't accept cash, but VISA, MASTERCARD and Paypal work great!"
             ]
         },
         {
             "tag": "funny",
             "patterns": [
-                "Tell me something funny",
-                "Tell me a joke",
-                "Say a joke",
-                "Tell me another joke"
+                "Tell me something funny", "Tell me something funny!", "Tell me a joke",
+                "Tell me joke", "Tell me a jokee", "Say a joke", "Say joke",
+                "Tell me another joke", "Make me laugh", "Joke plz", "Gimme a joke",
+                "I need a laugh", "Cheer me up", "Say something funny", "Got any jokes?",
+                "Hit me with a joke", "Funny joke please", "Entertain me",
+                "Make me smile", "I'm bored, tell me a joke"
             ],
             "responses": [
                 "What do you call a pony with a cough? A little horse!",
-                "What did one hat say to the other? You wait here. Ill go on a head!",
-                "What do you call a magic dog? A labracadabrador!"
+                "What did one hat say to the other? You wait here. I'll go on a head!",
+                "What do you call a magic dog? A labracadabrador!",
+                "Why don't scientists trust atoms? Because they make up everything!",
+                "What do you call cheese that isn't yours? Nacho cheese!",
+                "Why did the scarecrow win an award? Because he was outstanding in his field!",
+                "What do you call a sleeping dinosaur? A dino-snore!",
+                "Why can't you give Elsa a balloon? Because she'll let it go!",
+                "I told my coffee a joke. It spit it out laughing!",
+                "Why do cows wear bells? Because their horns don't work!",
+                "What's a skeleton's least favourite room? The living room!",
+                "I used to hate facial hair, but then it grew on me!"
+            ]
+        },
+        {
+            "tag": "delivery",
+            "patterns": [
+                "How long will it take to deliver it?", "How long will it take?",
+                "How long delivery?", "How long will the delivery be?",
+                "How long will delivery be?", "When will u deliver?",
+                "When will it arrive?", "Delivery time?", "How long for delivery?",
+                "When can I expect my order?", "Whens my order coming?",
+                "Is delivery fast?", "How fast do you ship?", "Shipping time?",
+                "How long does shipping take?", "When will my package arrive?",
+                "Estimated delivery?", "ETA on delivery?",
+                "How many days for delivery?", "Will it arrive this week?"
+            ],
+            "responses": [
+                "The delivery will take 2-3 days, based on your current location!",
+                "Around 2 to 3 days!",
+                "You can expect your order within 2-3 business days!",
+                "Delivery typically takes 2 to 3 days — we'll keep you posted!",
+                "Most orders arrive within 2-3 days of being placed!",
+                "We aim to deliver within 2-3 business days!",
+                "Your order should be with you in 2 to 3 days!",
+                "We process and ship quickly — expect delivery in 2-3 days!",
+                "Hang tight! Your order will arrive in about 2-3 days!"
+            ]
+        },
+        {
+            "tag": "product_quality",
+            "patterns": [
+                "How good is the product?", "How good products?", "How good the product?",
+                "What's the quality of the product?", "Whats the quality?", "Quality good?",
+                "What are the reviews of the product?", "What r the reviews?",
+                "U have good products?", "Product reviews?", "Is product good?",
+                "Are your products worth it?", "Should I trust your products?",
+                "Is it high quality?", "Any bad reviews?", "Do people like your products?",
+                "What do customers say?", "Is it worth buying?",
+                "Are your products reliable?", "Do you have good ratings?"
+            ],
+            "responses": [
+                "We have great reviews!",
+                "Our products are high quality made!",
+                "Customers love our products!",
+                "We take quality very seriously — our customers agree!",
+                "We're proud of our 5-star ratings from happy customers!",
+                "Our products are carefully sourced and selected for the best experience!",
+                "Hundreds of satisfied customers can't be wrong!",
+                "Quality is our top priority — we never compromise!",
+                "From our coffee to our electronics and clothing, everything is top-rated by our customers!",
+                "We stand behind every product we sell!",
+                "You won't be disappointed — our products speak for themselves!"
+            ]
+        },
+        {
+            "tag": "pricing",
+            "patterns": [
+                "How much does it cost?", "How much does coffee cost?", "How much is a phone?",
+                "What are the prices?", "Whats the price?", "Price list?",
+                "Is it expensive?", "Is it cheap?", "How much do u charge?",
+                "What does it cost?", "Tell me the prices", "How much for coffee?",
+                "How much for electronics?", "Any discounts?", "Do u have deals?",
+                "How much for clothing?", "How much for accessories?", "How much for home goods?"
+            ],
+            "responses": [
+                "Please visit our website for the full price list!",
+                "Check our website for the latest prices and deals!",
+                "Our prices are listed on our website — very competitive!",
+                "Head over to our website to see all current prices!",
+                "We offer great value! Check our full price list on the website!",
+                "Pricing info is available on our website — we think you'll like what you see!",
+                "We regularly run deals and discounts! Check our website for the latest!",
+                "Our prices are affordable and fair. See the full list on our website!"
+            ]
+        },
+        {
+            "tag": "hours",
+            "patterns": [
+                "What are your opening hours?", "When are you open?",
+                "What time do you open?", "What time do you close?",
+                "Are you open now?", "Are u open today?", "Opening hours?",
+                "Hours of operation?", "When do you close?",
+                "What time does the store close?", "Are you open on weekends?",
+                "Open on Sunday?", "Open on Saturday?",
+                "Do u open on holidays?", "What time do u open?"
+            ],
+            "responses": [
+                "Our online store is open 24/7! Our physical location is open Monday to Friday, 8am to 8pm, and weekends 9am to 6pm!",
+                "You can shop online anytime! Our physical store hours are Mon-Fri 8am-8pm and Sat-Sun 9am-6pm!",
+                "The website never closes! But if you'd like to visit us in person, we're open weekdays 8am-8pm and weekends 9am-6pm!",
+                "We're always available online! Our physical store is open every day — weekdays 8am-8pm, weekends 9am-6pm!",
+                "Shop online 24/7, or visit our store Mon-Fri 8am-8pm and Sat-Sun 9am-6pm!",
+                "Our e-shop is always open! In-store hours are 8am-8pm on weekdays and 9am-6pm on weekends.",
+                "Feel free to browse and order online anytime! We're open 7 days a week in person too.",
+                "The online store is available around the clock! Physical store: weekdays 8am-8pm, weekends 9am-6pm."
+            ]
+        },
+        {
+            "tag": "location",
+            "patterns": [
+                "Where are you located?", "Where is your store?", "Whats your address?",
+                "What's your address?", "Where can I find you?",
+                "Do you have a physical store?", "Where r u located?",
+                "Store location?", "How do I get to your store?",
+                "Is there a shop near me?", "Do u have a shop?",
+                "Where can I pick up my order?", "Are u online only?",
+                "Do you have a location?"
+            ],
+            "responses": [
+                "You can find us at 123 Main Street! You can also order online through our website.",
+                "We are located at 123 Main Street. Visit us or order online!",
+                "Our store is at 123 Main Street — we'd love to see you!",
+                "Come visit us at 123 Main Street, or shop from home on our website!",
+                "We have a physical store at 123 Main Street and also sell online!",
+                "123 Main Street is where you'll find us! Or skip the trip and order online.",
+                "You can shop in-store at 123 Main Street or online at our website!",
+                "Drop by at 123 Main Street any time during opening hours!"
+            ]
+        },
+        {
+            "tag": "order_status",
+            "patterns": [
+                "Where is my order?", "Wheres my order?", "Track my order",
+                "Order status?", "Has my order shipped?", "Did my order go through?",
+                "Is my order confirmed?", "I haven't received my order",
+                "I havent received my order", "My order is late", "Order not arrived",
+                "Order tracking?", "Can I track my package?",
+                "When will my order ship?", "Check my order"
+            ],
+            "responses": [
+                "Please check your email for tracking information, or contact us directly for help!",
+                "You should have received a tracking email! If not, feel free to reach out to our support team.",
+                "Your tracking details were sent to your email after your order was placed!",
+                "Check your inbox for a shipping confirmation with tracking info!",
+                "If your order is delayed, please contact our support team and we'll sort it out!",
+                "We send tracking updates by email — check your spam folder too just in case!",
+                "Our team will be happy to check your order status. Reach out to support!",
+                "Orders are typically processed within 24 hours. You'll get an email update shortly after!"
+            ]
+        },
+        {
+            "tag": "returns",
+            "patterns": [
+                "Can I return my order?", "How do I return a product?",
+                "Return policy?", "Refund policy?", "Can I get a refund?",
+                "I want to return my item", "How do returns work?",
+                "Is there a return policy?", "What if I dont like the product?",
+                "What if I don't like the product?", "Can I exchange my item?",
+                "Wrong item delivered", "I got the wrong order",
+                "Product was damaged", "My product arrived broken"
+            ],
+            "responses": [
+                "We accept returns within 14 days of delivery. Please contact our support team for assistance!",
+                "If you're not satisfied, we'll make it right! Reach out to us within 14 days of receiving your order.",
+                "Your satisfaction is our priority! Contact us within 14 days for a return or refund.",
+                "We're sorry to hear that! Please get in touch and we'll arrange a return or replacement.",
+                "Returns are hassle-free — just contact us within 14 days and we'll take care of it!",
+                "We offer refunds and exchanges within 14 days. Our support team is here to help!",
+                "No worries! If something isn't right, contact us and we'll make it right.",
+                "We stand by our products. If there's an issue, we'll resolve it quickly!"
+            ]
+        },
+        {
+            "tag": "contact",
+            "patterns": [
+                "How can I contact you?", "How do I reach you?", "Customer support?",
+                "Support contact?", "Can I talk to a human?",
+                "I need to speak to someone", "Email address?", "Phone number?",
+                "Whats your email?", "How do I get in touch?", "Contact info?",
+                "Is there a support team?", "Can I call you?",
+                "I need help from a real person", "Live support available?"
+            ],
+            "responses": [
+                "You can reach us at support@ourstore.com or call us at +1-800-123-456!",
+                "Feel free to email us at support@ourstore.com — we're happy to help!",
+                "Our support team is available at support@ourstore.com or +1-800-123-456!",
+                "Drop us an email at support@ourstore.com and we'll get back to you shortly!",
+                "Call us at +1-800-123-456 or send an email to support@ourstore.com!",
+                "We're always happy to hear from you! Email support@ourstore.com anytime.",
+                "A real human is just an email away at support@ourstore.com!",
+                "Our friendly support team can be reached at support@ourstore.com or by phone at +1-800-123-456!"
+            ]
+        },
+        {
+            "tag": "about",
+            "patterns": [
+                "Who are you?", "What is this?", "What do you do?",
+                "Tell me about yourself", "What kind of shop is this?",
+                "What is your store about?", "What's your brand?",
+                "What company is this?", "Tell me about the company",
+                "Is this a bot?", "Are you a bot?", "Are u a robot?",
+                "Am I talking to a bot?", "What is your business?"
+            ],
+            "responses": [
+                "We are an online store selling coffee, electronics, clothing, bags, accessories, and home goods!",
+                "We're an e-shop offering premium coffee products alongside electronics, fashion, bags, accessories, and home essentials. I'm your virtual assistant!",
+                "I'm a virtual assistant for an online shop that carries coffee, electronics, clothing, bags, accessories, and home goods!",
+                "This is a one-stop e-shop for coffee lovers and everyday shoppers — and I'm here to help you find what you need!",
+                "We're passionate about great products at great prices. From coffee to electronics and fashion, we've got you covered!",
+                "Yes, I'm a bot! But a very helpful one :) We sell coffee, electronics, clothing, bags, accessories, and more!",
+                "We're a dedicated e-commerce brand focused on quality products and customer happiness!",
+                "Think of me as your personal shopping assistant. We carry coffee, electronics, clothing, and much more — ask me anything!",
+                "We started as a small online store and grew into a full e-shop with a wide range of products — now we're here to serve you!"
             ]
         }
     ]

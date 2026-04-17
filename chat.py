@@ -44,9 +44,9 @@ while True:
     probs = torch.softmax(output, dim=1)
     prob = probs[0][[predicted.item()]]
     
-    if prob.item() > 0.75: # If prob higher than 75%, than do:
+    if prob.item() > 0.5: # If prob higher than 50%, than do:
         for intent in intents["intents"]:
             if tag == intent["tag"]:
                 print(f"{bot_name}: {random.choice(intent['responses'])}") # Func choosing rand what respond to use
     else:
-        print(f"{bot_name}: I do not understand...")
+        print(f"{bot_name}: Sorry, but I don't understand your request. Try to rephrase your request.")
